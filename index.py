@@ -1,4 +1,5 @@
 # # put the elements to their right places
+import utils.session
 def insertion_sort(arr):
     for i in range(1, len(arr)):
         key = arr[i]           # pick the current element
